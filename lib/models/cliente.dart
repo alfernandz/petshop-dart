@@ -17,7 +17,7 @@ class Cliente {
 
 @override
   String toString(){
-    return '$nombre - $email';
+    return '$nombre ($email) - ${telefono ?? "No disponible"} - ${direccion ?? "Direccion no indicada"} ';
   }
   
 }

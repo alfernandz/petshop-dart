@@ -1,4 +1,5 @@
 import 'package:petshop/database/supabase_client.dart';
+import 'package:petshop/extensions/precio_extension.dart';
 import 'package:petshop/models/cliente.dart';
 import 'package:petshop/models/gato.dart';
 import 'package:petshop/models/mascota.dart';
@@ -106,9 +107,17 @@ catalogo.every((m)=>m.disponible);
 var total = catalogo.fold<double>(0, (acum, mascota)=> acum +mascota.precio);
 print(total);
 
+print(mascota1.precio.toEuro());
+
+print("alex f.".capitalizar())
 
 
+//practicar extensiones 
+print(DateTime.now());
+print(DateTime.now().formatoSimple());
 
+print (mascota1.esCara());
+print(mascota2.precio.aplicarDescuento(10));
 
 /*
 var calculo1 = calcularIva(100.0);

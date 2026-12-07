@@ -14,5 +14,7 @@ print(cliente5.direccion?.lenght); //hay que poner ? si el valor es nulo
 print(cliente1.direccion ?? 'Sin dirección'); //si el valor es nulo devolverá Sin dirección
 print(cliente5.telefono ?? 'Sin teléfono'); //si el valor es nulo devolverá Sin teléfono
 
+List <String>? vacunas;
 
+print(vacunas?.length);
 }
