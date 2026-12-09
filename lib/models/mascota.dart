@@ -1,8 +1,10 @@
 
 
-class Mascota {
+import 'package:petshop/models/entidad.dart';
 
-  final int _id;
+class Mascota extends Entidad {
+
+  
   final String _nombre;
   final String _especie;
   final int _edad;
@@ -11,7 +13,7 @@ class Mascota {
   String? observaciones;
 
   Mascota(
-    this._id,
+    super.id,
     this._nombre,
     this._especie,
     this._edad,
@@ -20,10 +22,10 @@ class Mascota {
     this._observaciones,
   );
 
-  Mascota.vacia(): _id=0, _nombre="", _especie="", _edad=0, _precio=0.0, _disponible=false, _observaciones=null;
+  Mascota.vacia(super.id):  _nombre="", _especie="", _edad=0, _precio=0.0, _disponible=false, _observaciones=null;
 
   //final mascota => Mascota.vacia();
-  int get id => _id;
+  int get id => super.id;
   String get nombre => _nombre;
   String get especie => _especie;
   int get edad => _edad;

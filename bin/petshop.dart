@@ -1,3 +1,5 @@
+import 'dart:ffi';
+
 import 'package:petshop/database/supabase_client.dart';
 import 'package:petshop/extensions/precio_extension.dart';
 import 'package:petshop/models/cliente.dart';
@@ -17,7 +19,7 @@ void main() async{
 print(mascotas);
 
 
-final mascota1 = Mascota(4, "Marcelo", "gato", 3, 5000.0, true);
+final mascota1 = Mascota(4, "Marcelo", "gato", 3, 5000.0, true, );
 final mascota2 = Mascota(5, "Beca", "gato", 2, 7000.0, true);
 mascota1.mostrarInformacion();
 print (mascota1);
@@ -118,6 +120,21 @@ print(DateTime.now().formatoSimple());
 
 print (mascota1.esCara());
 print(mascota2.precio.aplicarDescuento(10));
+
+var caja1 = Caja<Int>(1);
+var caja2 = Caja<String>("Fermin");
+
+print(caja2.obtener());
+
+final mascotaR= Repository<Mascota>();
+var mascota6=Mascota(6, "Blue", "Medusa", 3000.9, true, null);
+mascotaRepository.add(mascota6);
+
+print(mascotaRepository.getAll().toString());
+
+var asignaturas= Par<String, double>('Fermin', 0.0)
+print(asignaturas.toString());
+
 
 /*
 var calculo1 = calcularIva(100.0);

@@ -1,5 +1,7 @@
 
-class Cliente {
+import 'package:petshop/models/entidad.dart';
+
+class Cliente extends Entidad{
 
   int id;
   String nombre;
@@ -8,7 +10,7 @@ class Cliente {
   String? direccion;
 
   Cliente (
-    this.id,
+    super.id,
     this.nombre,
     this.email,
     this.telefono,
