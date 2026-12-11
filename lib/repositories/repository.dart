@@ -13,11 +13,11 @@ List<T>getAll(){
   return _items;
   }
 
-  T findById(int id){
+  T? findById(int id){
     return _items.where((item)=>item.id==id).firstOrNull;
   }
 
-  T findById2(int id){
+  T? findById2(int id){
     try{
     return _items.firstWhere((item)=>item.id==id);
   }catch(_){

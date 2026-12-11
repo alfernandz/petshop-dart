@@ -145,6 +145,13 @@ var calculo3 = calcularVenta(precio:100, descuento:5.5);
 
 var calculo5 = calcularVenta2(precio: 50.0, descuento: 7.0);
 
+Comprobación funcionamiento BBDD
+
+var supabase = DatabaseConfig.client;
+final mascotas = await supabase.from('mascotas').select();
+print(mascotas);
+
+
 */
 }
 
